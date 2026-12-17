@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Defined Objects</title>
+  <style>
+    body {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+      background-color: #FAFAFA;
+      color: #000000;
+      font-family: Helvetica, Arial, sans-serif;
+      font-size: 16px;
+    }
+
+    a {
+      color: #0000FF;
+    }
+    a:visited {
+      color: #800080;
+    }
+    a:active {
+      color: #FF0000;
+    }
+
+    .mono {
+      font-family: "Courier", "Courier New", monospace;
+    }
+
+    .small-text {
+      font-size: 13px;
+    }
+
+    .header-bar, .footer-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .header-bar {
+      padding-top: 30px;
+      padding-bottom: 20px;
+    }
+
+    .footer-bar {
+      padding-top: 10px;
+      padding-bottom: 20px;
+    }
+
+    .site-title {
+      font-size: 32px;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .site-title a {
+      color: #000000;
+      text-decoration: none;
+    }
+
+    h2, .artwork-title {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #CCCCCC;
+    }
+
+    .two-col-section {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      margin: 20px 0;
+    }
+
+    .col-image {
+      flex: 1;
+    }
+
+    .col-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .col-text {
+      flex: 1;
+    }
+
+    @media (max-width: 768px) {
+      .two-col-section {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+
+    .fill-image {
+      width: 100%;
+      max-height: 600px;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .mission-text {
+      line-height: 1.5;
+    }
+
+    /* Form Styling */
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    input[type="text"], 
+    input[type="email"], 
+    textarea {
+      max-width: 100%;
+      box-sizing: border-box;
+      font-family: "Courier", "Courier New", monospace;
+      padding: 6px;
+    }
+
+    textarea {
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header-bar">
+    <h1 class="site-title">
+      <a href="index.htm">DEFINED OBJECTS</a>
+    </h1>
+    <span class="mono">[ EST. 2027 // ALWAYS UNDER CONSTRUCTION ]</span>
+  </header>
+
+  <hr>
+
+  <marquee scrollamount="4" class="mono">
+    Single object gallery | Supporting independent artists and designers
+  </marquee>
+
+  <hr>
+
+  <nav>
+    <h2>MENU</h2>
+    <ul class="mono">
+      <li><a href="index.htm">Home</a></li>
+      <li><a href="NOW on Display.htm">NOW on Display</a></li>
+      <li><a href="About Defined Objects.htm">About Defined Objects</a></li>
+      <li><a href="For Artist.htm">For Artists</a></li>
+      <li><a href="Past Features.htm">Past Features</a></li>
+      <li><a href="Inquire.htm">Inquire</a></li>
+    </ul>
+  </nav>
+
+  <hr>
+
+  <main>
+    <div class="two-col-section">
+      <div class="col-image">
+        <img 
+          src="OLV9.jpg"
+          alt="OLV9"
+        >
+      </div>
+
+      <section class="col-text">
+        <h2>ABOUT DEFINED OBJECTS</h2>
+        <p class="mission-text">
+          Defined Objects is a single-object window gallery in the heart of Mechelen, rooted in the belief that art and design should be accessible to everyone. Dedicated to amplifying independent creators, we bring singular works directly into the public space. By exhibiting one piece at a time—and periodically introducing a new creator—we eliminate visual noise and spark everyday encounters, giving emerging voices a democratic stage and undivided attention.
+        </p>
+      </section>
+    </div>
+
+    <hr>
+
+    <section>
+      <h2>WHY ONE OBJECT?</h2>
+      <p class="mission-text">
+       In a world saturated with visual overload and fast-scrolling feeds, true attention has become rare. Traditional galleries often display dozens of works at once, asking visitors to divide their focus. At Defined Objects, we deliberately slow things down. By dedicating our space to a single creation, we give the object room to breathe—allowing passersby to pause, look closer, and truly connect with the craftsmanship and story behind it.
+      </p>
+    </section>
+
+    <hr>
+    
+    <section>
+      <h2>ART WITHOUT THRESHOLDS</h2>
+      <p class="mission-text">
+      Located on Mechelen’s vibrant Onze-Lieve-Vrouwestraat, our gallery has no doors to open, no admission fees, and no intimidating white-cube etiquette. The street is our viewing room. Whether you are a dedicated art collector or simply walking by with your groceries, Defined Objects invites spontaneous, everyday encounters with contemporary design and art.
+      </p>
+    </section>
+    
+    <hr>
+    
+    <section>
+      <h2>A STAGE FOR INDEPENDENT MAKERS</h2>
+      <p class="mission-text">
+      Breaking into the traditional gallery circuit can be challenging for emerging and independent creators. Defined Objects acts as an accessible launchpad and public showcase. Periodically, the window transforms to spotlight a new artist or designer—offering them visibility, street-level engagement, and an honest platform to share their work with the community.
+      </p>
+    </section>
+    
+    <hr>
+    
+    <section>
+      <h2>VISIT & CONNECT</h2>
+      <p class="mono">
+     Location</p>
+     Onze-Lieve-Vrouwestraat 9<br>
+     2800 Mechelen, Belgium
+     
+     <p class="mono">
+     Opening Hours<br>
+     </p>
+     24/7 from the street<br>
+      
+      <br><br>
+      
+      Are you an independent artist or designer interested in exhibiting a piece? <br>
+      Would you like to buy a piece or support one of our featured artists?<br>
+      Contact us using the form below. We'd love to hear from you and start a conversation.
+    </section>
+    
+    <hr>
+    
+    <section>
+      <h2>GET FEATURED</h2>
+      <form action="mailto:coppensfiel@gmail.com" method="post" enctype="text/plain">
+        <div class="form-group">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" size="38" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Contact E-mail:</label>
+          <input type="email" id="email" name="email" size="38" required>
+        </div>
+
+        <div class="form-group">
+          <label for="link">Link to Project (cloud folder/Insta ...):</label>
+          <input type="text" id="link" name="link" size="38">
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="8" required></textarea>
+        </div>
+
+        <input type="submit" value="Send">
+        <input type="reset" value="Reset">
+      </form>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer class="footer-bar mono small-text">
+    <span>Fiel Coppens</span>
+    <span>Copyright &copy; 2027</span>
+  </footer>
+
+</body>
+</html>
