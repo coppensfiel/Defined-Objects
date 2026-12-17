@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Defined Objects</title>
+  <style>
+    body {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+      background-color: #FAFAFA;
+      color: #000000;
+      font-family: Helvetica, Arial, sans-serif;
+      font-size: 16px;
+    }
+
+    a {
+      color: #0000FF;
+    }
+    a:visited {
+      color: #800080;
+    }
+    a:active {
+      color: #FF0000;
+    }
+
+    .mono {
+      font-family: "Courier", "Courier New", monospace;
+    }
+
+    .small-text {
+      font-size: 13px;
+    }
+
+    .header-bar, .footer-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: px;
+    }
+
+    .header-bar {
+      padding-top: 30px;
+      padding-bottom: 20px;
+    }
+
+    .footer-bar {
+      padding-top: 10px;
+      padding-bottom: 20px;
+    }
+
+    .site-title {
+      font-size: 32px;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .site-title a {
+      color: #000000;
+      text-decoration: none;
+    }
+
+    h2, .artwork-title {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #CCCCCC;
+    }
+
+    .fill-image {
+      width: 100%;
+      max-height: 600px;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    
+     .half-row {
+        display: flex;
+          gap: 2%; /* optional spacing between images */
+          width: 100%;
+    }
+
+.half-row img {
+  width: 49%; /* or flex: 1; */
+  height: auto; /* keeps aspect ratio */
+  max-height: 600px;
+  object-fit: cover; /* optional cropping if heights differ */
+}
+
+@media (max-width: 768px) {
+  .half-row {
+    flex-direction: column;
+  }
+
+  .half-row img {
+    width: 100%;
+    margin-bottom: 16px
+  }
+}
+
+    .mission-text {
+      line-height: 1.5;
+    }
+
+    /* Form Styling */
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    input[type="text"], 
+    input[type="email"], 
+    textarea {
+      max-width: 100%;
+      box-sizing: border-box;
+      font-family: "Courier", "Courier New", monospace;
+      padding: 6px;
+    }
+
+    textarea {
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header-bar">
+    <h1 class="site-title">
+      <a href="index.htm">DEFINED OBJECTS</a>
+    </h1>
+    <span class="mono">[ EST. 2027 // ALWAYS UNDER CONSTRUCTION ]</span>
+  </header>
+
+  <hr>
+
+  <marquee scrollamount="4" class="mono">
+    Single object gallery | Supporting independent artists and designers
+  </marquee>
+
+  <hr>
+
+  <nav>
+    <h2>MENU</h2>
+    <ul class="mono">
+      <li><a href="index.htm">Home</a></li>
+      <li><a href="NOW on Display.htm">NOW on Display</a></li>
+      <li><a href="About Defined Objects.htm">About Defined Objects</a></li>
+      <li><a href="For Artist.htm">For Artists</a></li>
+      <li><a href="Past Features.htm">Past Features</a></li>
+      <li><a href="Inquire.htm">Inquire</a></li>
+    </ul>
+  </nav>
+
+  <hr>
+  
+  <section>
+      <h2>NOW on DISPLAY</h2>
+       <p class="mono small-text">17 December 2026 - 12 Januari 2027</p>
+    </section>
+  
+  <hr>
+  
+
+  <main>
+    <section>
+     
+      <p>
+        <span class="artwork-title">TITLE</span><br>
+        <span class="small-text">Artist Name</span>
+      </p>
+      <p class="mono small-text">2027</p>
+
+      <p><img 
+          src="now1.jpg" 
+          alt="NOW on Display" 
+          class="fill-image"
+      ></p>
+      
+      <div class="half-row">
+        <img src="now2.jpg" 
+          alt="NOW on Display" alt="First image">
+        <img src="now3.jpg" 
+          alt="NOW on Display" alt="Second image">
+      </div>
+      <br>
+      <div class="half-row">
+        <img src="now4.jpg" 
+          alt="NOW on Display" alt="First image">
+        <img src="now5.jpg" 
+          alt="NOW on Display" alt="Second image">
+      </div>
+      
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>ABOUT THE OBJECT</h2>
+      <p class="mission-text">
+        <strong>The Title</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+      </p>
+    </section>
+
+    
+    <hr>
+
+    <section>
+      <h2>VISIT</h2>
+      <p class="mission-text">
+        Swing by our window gallery anytime, day or night, the view is always open.
+      </p>
+      <p><b>Onze-Lieve-Vrouwestraat 9<br>
+      2800 Mechelen, Belgium</B></p>
+      <p>Our gallery has no doors to open, no admission fees, and no intimidating white-cube etiquette. The street is our viewing room. Whether you are a dedicated art collector or simply walking by with your groceries, Defined Objects invites spontaneous, everyday encounters with contemporary design and art.</p>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>INQUIRE ABOUT THE PIECE</h2>
+      <form action="mailto:coppensfiel@gmail.com" method="post" enctype="text/plain">
+        <div class="form-group">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" size="38" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Contact E-mail:</label>
+          <input type="email" id="email" name="email" size="38" required>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="8" required></textarea>
+        </div>
+
+        <input type="submit" value="Send">
+        <input type="reset" value="Reset">
+      </form>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer class="footer-bar mono small-text">
+    <span>Fiel Coppens</span>
+    <span>Copyright &copy; 2027</span>
+  </footer>
+
+</body>
+</html>
