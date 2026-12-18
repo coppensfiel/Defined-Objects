@@ -39,15 +39,35 @@
       <small>Artist Name</small></h3>
       
       <p>2027</p>
-      <img src="images/now1.jpg" alt="NOW on Display" style="width: 100%; max-width: 1100px; max-height: 80%;" border="0">
-      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; row-gap: 8px; column-gap: 20px;">
-          <img src="images/now2.jpg" alt="NOW on Display" style="max-width: 550px;">
-          <img src="images/now3.jpg" alt="NOW on Display" style="max-width: 550px;">
-      </div>
-      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; row-gap: 8px; column-gap: 20px;">
-          <img src="images/now4.jpg" alt="NOW on Display" style="max-width: 550px;">
-          <img src="images/now5.jpg" alt="NOW on Display" style="max-width: 550px;">
-      </div>
+      
+  <style>
+    .photo-grid {
+     display: grid;
+     grid-template-columns: repeat(2, minmax(0, 1fr));
+     gap: 20px;
+     }
+
+  .photo-grid img {
+     display: block;
+     width: 100%;
+     max-width: none; /* overrides any 540px cap */
+     height: auto;
+     }
+
+  @media (max-width: 768px) {
+     .photo-grid {
+     grid-template-columns: 1fr;}
+     }
+  </style>
+
+  <div class="photo-grid">
+     <img src="images/now1;jpg" alt="NOW on Display">
+     <img src="images/now2.jpg" alt="NOW on Display">
+     <img src="images/now3.jpg" alt="NOW on Display">
+     <img src="images/now4.jpg" alt="NOW on Display">
+     <img src="images/now5.jpg" alt="NOW on Display">
+     <img src="images/now6.jpg" alt="NOW on Display">
+  </div>
       <p></p>
 
   <hr size="1" noshade color="#000000">
