@@ -90,30 +90,57 @@
   <hr size="1" noshade color="#000000">
 
 <h3>INQUIRE ABOUT THE PIECE</h3>
-  <form id="inquire-form">
-    <p>Name:<br><input type="text" name="name" size="38" style="max-width: 100% ; box-sizing: border-box" required></p>
-    <p>Contact E-mail:<br><input type="text" name="email" size="38" style="max-width: 100% ; box-sizing: border-box" required></p>
-    <p>Message:<br><textarea name="message" rows="8" style="width: 100%; max-width: 1100px; box-sizing: border-box" required></textarea></p>
-    <p>
-      <input type="submit" value="Send">
-      <input type="reset" value="Reset">
-    </p>
-  </form>
+<form id="inquire-form" action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="31258a63-16c2-4c08-baee-f3f9d85bbfe1">
+  <input type="hidden" name="subject" value="Inquire About the Piece">
+  <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off">
 
-  <script>
-    document.getElementById("inquire-form").addEventListener("submit", function (e) {
-      e.preventDefault();
-      const data = new FormData(e.target);
-      const email = ["coppensfiel", "gmail.com"].join("@");
-      const subject = encodeURIComponent("Inquire About the Piece: " + data.get("name"));
-      const body = encodeURIComponent(
-        "Name: " + data.get("name") + "\n" +
-        "Contact E-mail: " + data.get("email") + "\n\n" +
-        data.get("message")
-      );
-      window.location.href = "mailto:" + email + "?subject=" + subject + "&body=" + body;
-    });
-  </script>
+  <p>
+    <label for="inquire-name">Name:</label><br>
+    <input id="inquire-name" type="text" name="name" size="38" style="max-width: 100%; box-sizing: border-box" required>
+  </p>
+  <p>
+    <label for="inquire-email">Contact E-mail:</label><br>
+    <input id="inquire-email" type="email" name="email" size="38" style="max-width: 100%; box-sizing: border-box" required>
+  </p>
+  <p>
+    <label for="inquire-message">Message:</label><br>
+    <textarea id="inquire-message" name="message" rows="8" style="width: 100%; max-width: 1100px; box-sizing: border-box" required></textarea>
+  </p>
+  <p>
+    <input type="submit" value="Send">
+    <input type="reset" value="Reset">
+  </p>
+  <p id="inquire-status" role="status" aria-live="polite"></p>
+</form>
+
+<script>
+  const form = document.getElementById("inquire-form");
+  const statusEl = document.getElementById("inquire-status");
+
+  form.addEventListener("submit", async function (e) {
+    e.preventDefault();
+    statusEl.textContent = "Sending...";
+
+    try {
+      const response = await fetch(form.action, {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: new FormData(form)
+      });
+      const result = await response.json();
+
+      if (response.ok && result.success) {
+        statusEl.textContent = "Thank you! Your message has been sent.";
+        form.reset();
+      } else {
+        statusEl.textContent = result.message || "Could not send message. Please try again.";
+      }
+    } catch (err) {
+      statusEl.textContent = "Network error. Please try again later.";
+    }
+  });
+</script>
 
 
   <hr size="1" noshade color="#000000">
