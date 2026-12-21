@@ -1,0 +1,133 @@
+<tt>
+<html>
+<head>
+  <head>
+  <title>Defined Objects</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="max-width: 1100px; margin: 20px auto; padding: 0 20px" bgcolor="#fafafa" text="#000000" link="#000000" vlink="#000000" alink="#000000" topmargin="30" bottommargin="20" leftmargin="20" rightmargin="20">
+
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; row-gap: 8px; column-gap: 20px;">
+  <h1 style="margin: 0;"><a href="index.htm">DEFINED OBJECTS</a></h1>
+  <span>[ EST. 2027 // ALWAYS UNDER CONSTRUCTION ]</span>
+  </div>
+  
+  <p></p>
+  
+  <hr size="1" noshade color="#000000">
+
+  <marquee scrollamount="6 ">
+    Single object gallery | Supporting independent artists and designers
+  </marquee>
+
+  <hr size="1" noshade color="#000000">
+
+  <h3>MENU</h3>
+  <p><a href="index.htm">Home</a><br>
+    <a href="NOW-on-Display.htm">NOW on Display</a><br>
+    <a href="About-Defined-Objects.htm">About Defined Objects</a><br>
+    <a href="For-Artist.htm">For Artists</a><br>
+    <a href="Past-Features.htm">Past Features</a><br>
+    <a href="Inquire.htm">Inquire</a></p>
+
+  <hr size="1" noshade color="#000000">
+
+   <h3>INQUIRE</h3>
+  <p>
+      Defined Objects connects visitors, collectors, and partners directly with the independent artists and designers featured in our window gallery. Whether you saw a piece on Onze-Lieve-Vrouwestraat or discovered a creator in our archive, we facilitate the introduction and help get the conversation started.
+  </p>
+
+  <hr size="1" noshade color="#000000">
+  
+  <h3>HOW WE CAN HELP</h3>
+        <p><b>Acquiring a specific piece</b><br>
+        Ask about availability, pricing ... for the work currently on display or from Past Features.</p>
+        <p><b>Collaborations</b><br>
+        Reach out if you want to pair a featured creator with a space, brand, publication, or cultural project.</p>
+        <p><b>Commissioned work</b><br>
+        Share an initial idea, setting, or timeline if you would like to explore a custom piece with one of our artists or designers.</p>
+
+  <hr size="1" noshade color="#000000">
+  
+  <h3>HOW IT WORKS</h3>
+        <ol>
+            <li>Send a short note using the form below and mention which artist, designer, or object caught your eye.</li>
+            <li>We review your request and pass it directly to the creator with the context they need.</li>
+            <li>From there, we introduce you both so you can discuss details, pricing, timing, and practical arrangements directly.</li>
+        </ol>
+
+  <hr size="1" noshade color="#000000">
+  
+
+<h3>START A CONVERSATION</h3>
+<form id="inquiry-form" action="https://web3forms.com" method="POST">
+  <input type="hidden" name="access_key" value="31258a63-16c2-4c08-baee-f3f9d85bbfe1">
+  <input type="hidden" name="subject" value="Inquiry Form">
+  <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off">
+
+  <p>
+    <label for="inquiry-name">Name:</label><br>
+    <input id="inquiry-name" type="text" name="name" size="38" style="max-width: 100%; box-sizing: border-box" required>
+  </p>
+  <p>
+    <label for="inquiry-email">e-mail:</label><br>
+    <input id="inquiry-email" type="email" name="email" size="38" style="max-width: 100%; box-sizing: border-box" required>
+  </p>
+  <p>
+    <label for="inquiry-artist-project">Featured Artist/Project:</label><br>
+    <input id="inquiry-artist-project" type="text" name="featured_artist_project" size="38" style="max-width: 100%; box-sizing: border-box" required>
+  </p>
+  <p>
+    <label for="inquiry-message">Message:</label><br>
+    <textarea id="inquiry-message" name="message" rows="8" style="width: 100%; max-width: 1100px; box-sizing: border-box" required></textarea>
+  </p>
+  <p>
+    <input type="submit" value="Send">
+    <input type="reset" value="Reset">
+  </p>
+  <p id="inquiry-status" role="status" aria-live="polite"></p>
+</form>
+
+<script>
+  const inquiryForm = document.getElementById("inquiry-form");
+  const inquiryStatusEl = document.getElementById("inquiry-status");
+
+  inquiryForm.addEventListener("submit", async function (e) {
+    e.preventDefault();
+    inquiryStatusEl.textContent = "Sending...";
+
+    const formData = new FormData(inquiryForm);
+    formData.set("subject", "Inquiry Form: " + formData.get("name"));
+
+    try {
+      const response = await fetch(inquiryForm.action, {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: formData
+      });
+      const result = await response.json();
+
+      if (response.ok && result.success) {
+        inquiryStatusEl.textContent = "Thank you! Your message has been sent.";
+        inquiryForm.reset();
+      } else {
+        inquiryStatusEl.textContent = result.message || "Could not send message. Please try again.";
+      }
+    } catch (err) {
+      inquiryStatusEl.textContent = "Network error. Please try again later.";
+    }
+  });
+</script>
+
+
+  <hr size="1" noshade color="#000000">
+
+  <p>
+    <small>
+      Fiel Coppens | Copyright &copy; 2027
+    </small>
+  </p>
+
+</body>
+</html>
